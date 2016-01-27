@@ -1,1 +1,1 @@
-Welcome to the Upstate-Medical-Center wiki!
+1-26-16 Spoke with Rosemary Beach. She emailed provider list to me. I asked to be put on DTP list.
